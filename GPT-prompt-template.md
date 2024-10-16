@@ -10,9 +10,13 @@ Develop a comprehensive MQL5 indicator using EA31337 Framework with the followin
 
 Indicator main code structure:
 
-- File should start with a comment with @file and @brief description of the indicator.
+- File should start with a C++ compatible comment blocks having @file and @brief description of the indicator.
 - Must define: `OnInit()` and `OnCalculate()` methods.
-- Must define: INDI_FULL_NAME and INDI_SHORT_NAME directives with full and short name of indicator.
+- Must define: `INDI_FULL_NAME` and `INDI_SHORT_NAME` directives with full and short name of indicator.
+- Must define list of `#property` directives to specify additional indicator parameters (e.g. buffers, colors, levels, style, etc) wrapped in `#ifdef __MQL__ directive block`.
+- Must define list of `#property` directives (in separate #ifdef block) to specify copyright (EA31337 Ltd), link (ea31337.github.io) and description (equal to INDI_FULL_NAME).
+- Must specify indicator inputs.
+- Must include the following files: EA31337-classes/Indicator.define.h
 
 EA31337 Framework coding standards and rules (ignore during response):
 
